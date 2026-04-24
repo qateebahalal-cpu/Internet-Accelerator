@@ -1,0 +1,23 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+export const AI_PRESETS = {
+  "ultra-mode": {
+    "neural_layers": 12,
+    "prediction_window": "500ms",
+    "priority": "system_critical"
+  },
+  "gaming-mode": {
+    "neural_layers": 4,
+    "prediction_window": "50ms",
+    "priority": "io_optimized"
+  }
+};
+
+export const NETWORK_CONFIG = {
+  "dns_resolvers": ["1.1.1.1", "8.8.8.8", "9.9.9.9"],
+  "timeout": 5000,
+  "retries": 3
+};
